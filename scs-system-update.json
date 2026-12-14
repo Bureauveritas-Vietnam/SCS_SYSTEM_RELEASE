@@ -1,9 +1,9 @@
 {
     "schema": 2,
     "appId": "scs-system",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "platform": "windows-x64",
     "mode": "manual",
-    "notes": "Sửa lỗi Cos Review",
+    "notes": "Test Update",
     "pageUrl": "https://bureauveritas.sharepoint.com/:u:/t/SEASCS-DigitalApplication/IQCA4vnWDtsqRbdK0fKJgU7PAa-PPN9sRpMdhTI5hwZY1Tg?e=rEpHl8"
 }
